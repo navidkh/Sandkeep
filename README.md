@@ -30,10 +30,10 @@ Progress is saved in `/DATA/AppData/sandkeep` and shared between your devices.
 Open the address and choose **Add to Home Screen**. Full PWA install on Android and offline play need HTTPS. With Tailscale:
 
 ```bash
-sudo tailscale serve --bg --https=8190 http://localhost:8190
+sudo tailscale serve --bg --https=8443 http://127.0.0.1:8190
 ```
 
-and open `https://<server>.<tailnet>.ts.net:8190`.
+and open `https://<server>.<tailnet>.ts.net:8443`. Use a different HTTPS port than 8190: on the same port Tailscale takes over the plain `http://<tailscale-ip>:8190` address and it answers with error 400.
 
 ## Release a new version
 
