@@ -1,0 +1,30 @@
+name: sandkeep
+services:
+  sandkeep:
+    image: ghcr.io/navidkh/sandkeep:1.0.0
+    container_name: sandkeep
+    restart: unless-stopped
+    environment:
+      PASSWORD: ""
+    ports:
+      - target: 8080
+        published: "8190"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/sandkeep
+        target: /data
+x-casaos:
+  architectures: [amd64, arm64]
+  main: sandkeep
+  category: Games
+  title:
+    en_us: Sandkeep
+  tagline:
+    en_us: Castle building and siege strategy
+  description:
+    en_us: Build a castle, feed it, defend it and storm your rivals. Progress is saved in /DATA/AppData/sandkeep.
+  icon: https://raw.githubusercontent.com/navidkh/sandkeep/main/web/icon-512.png
+  index: /
+  port_map: "8190"
+  scheme: http

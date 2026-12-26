@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sandkeep</title>
+<meta name="claude:search" content="A 3D castle building and siege strategy game for the phone. Gather wood, stone and food, keep people happy, raise walls and towers, train an army and storm rival castles in the desert. Campaign, skirmish, endless siege and free build, in English and Persian.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1d1712">
+<meta name="description" content="A castle building and siege strategy game for the phone.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Sandkeep">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="box" hidden></div>
+<section id="hud" hidden>
+  <header><button id="res" aria-label="Realm"></button><button id="spd"></button><button id="pz"></button></header>
+  <div id="sub"><button id="goal"></button><button id="hint" hidden></button></div>
+  <canvas id="map" width="132" height="132"></canvas>
+  <div id="cmd"></div>
+</section>
+<div id="sheet" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<main id="ui"></main>
+<div id="load"><b>Sandkeep</b><i></i></div>
+<noscript>Sandkeep needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
