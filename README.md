@@ -9,7 +9,7 @@ A castle building and siege strategy game for the phone, in the spirit of the cl
 - **13 troop types**, with ladders, rams and catapults
 - **Six rival lords**, each with their own castle, army and temper
 - **Modes:** 12-mission campaign, 20-battle warpath, skirmish with allies, endless siege, free build
-- Pause, 1x to 3x speed, automatic trading. No waiting timers, no payments, no ads
+- Pause, 1x to 5x speed, automatic trading. No waiting timers, no payments, no ads
 
 An original game. Not linked to any other game or publisher.
 

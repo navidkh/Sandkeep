@@ -1,7 +1,7 @@
 name: sandkeep
 services:
   sandkeep:
-    image: ghcr.io/navidkh/sandkeep:1.0.0
+    image: ghcr.io/navidkh/sandkeep:1.1.0
     container_name: sandkeep
     restart: unless-stopped
     environment:
